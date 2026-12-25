@@ -2,7 +2,7 @@
 
 **Anime Figurine Portfolio / 1:7 Scale**
 
-两款非商业、非官方同人角色数字手办。全部展示图片为自己的 3D 建模作品的渲染图（AI 辅助）；并非官方模型或商品实物。
+两款非商业、非官方同人角色数字手办。展示图为 AI 辅助制作的 3D 渲染，素材来源见下方说明。
 
 [进入互动作品展厅 / Open gallery](https://xuem2007.github.io/anime-figurine-portfolio/)
 
@@ -18,9 +18,11 @@
 
 ## 02 · 新宇宙（Neo Universe）
 
-<img src="images/neo-universe/hero.jpg" width="360" alt="Neo Universe figurine">
+<img src="images/neo-universe/portrait.jpg" width="380" alt="新宇宙 · 静望肖像"> <img src="images/neo-universe/hero.jpg" width="304" alt="新宇宙 · 决胜服全身">
 
-灵感来自《赛马娘 Pretty Derby》的 Universe-Naut 决胜服。1/7 比例数字雕塑，分层金蓝长发、服装、袖口和展示底座。
+[静望 · 多视角展示](https://xuem2007.github.io/anime-figurine-portfolio/#neo)
+
+保留 A1 版的金蓝长发、马耳、星饰和 Universe-Naut 决胜服。面部采用 [Shado（@shadoners）](https://x.com/shadoners) 制作的新宇宙同人模型，经适配后用于这组静态渲染。
 
 [正面](images/neo-universe/front.jpg) · [角度 A](images/neo-universe/angle-a.jpg) · [背面](images/neo-universe/back.jpg) · [角度 B](images/neo-universe/angle-b.jpg) · [头像细节](images/neo-universe/portrait.jpg)
 
