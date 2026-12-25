@@ -2,11 +2,11 @@
 
 **Anime Figurine Portfolio / 1:7 Scale**
 
-两款非商业、非官方同人角色数字手办。展示图为 AI 辅助制作的 3D 渲染，素材来源见下方说明。
+这里收录了三位角色的非商业同人数字手办。展示图为 AI 辅助制作的 3D 渲染，素材来源见下方说明。
 
 [打开在线展厅](https://xuem2007.github.io/anime-figurine-portfolio/) · [直接看光脚版](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#standing)
 
-三组造型共 81 张图。每组有 11 个全身角度，穿鞋与光脚可以同角度切换，另有 5 张共用近景。点击大图放大，左右滑动或按方向键翻页。
+四组造型共 108 张图。每组有 11 个全身角度，穿鞋与光脚可以同角度切换，另有 5 张共用近景。点击大图放大，左右滑动或按方向键翻页。
 
 ## 01 · Gemini 猫（Gemini-chan）
 
@@ -33,11 +33,20 @@
 
 [正面](images/neo-universe/front.jpg) · [左前侧](images/neo-universe/angle-a.jpg) · [背面](images/neo-universe/back.jpg) · [右前侧](images/neo-universe/angle-b.jpg) · [头像细节](images/neo-universe/portrait.jpg)
 
+## 03 · 强击（Vivlos）
+
+| 开口笑 | 决胜服 · 穿靴 | 决胜服 · 光脚 |
+| :---: | :---: | :---: |
+| [![强击开口笑](images/vivlos/portrait.jpg)](images/vivlos/portrait.jpg) | [![强击穿靴全身](images/vivlos/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/#vivlos) | [![强击光脚全身](images/vivlos/bare/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#vivlos) |
+
+[浅笑](images/vivlos/smile.jpg) · [侧颜](images/vivlos/sideface.jpg) · [发带](images/vivlos/braid.jpg) · [锚饰](images/vivlos/anchor.jpg) · [背面](images/vivlos/back.jpg)
+
 ## 关于展示与权利
 
 本仓库仅收录渲染预览与展示页面，不提供 Blender、GLB、原始参考图、游戏提取资产或完整工程包。角度切换为预渲染视图，不是公开 3D 网格。非商业同人练习；与 Google、Cygames、Good Smile Company 等无官方关联。未声明已具备商业授权，也不宣称模型具备实体打印条件。
 
 - Gemini 猫角色原案：[ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597)；[参考图索引](https://xn--pssy23gqgbz2d718b.com/zh-hant/works/gemini202610170002.html)。设定补全：[lmy414 / ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)，补全部分为 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。本项目对应衍生渲染沿用相同许可（不改变原案及其他第三方权利）。
 - Neo Universe 归 Cygames；[角色官网](https://umamusume.jp/character/neouniverse/)、[二创指南](https://umamusume.jp/derivativework_guidelines/)、[Good Smile 造型参考](https://www.goodsmile.com/en/product/1136846/POP+UP+PARADE+Neo+Universe+L+Size)。不以 CC0/MIT 或其他协议授权角色本身。
+- 强击（Vivlos）归 Cygames，见[角色官网](https://umamusume.jp/character/vivlos/)。面部改编自ヨッシー制作的ヴィブロス同人模型。这里只展示渲染静帧。
 
 详细来源见 [CREDITS.md](CREDITS.md)。

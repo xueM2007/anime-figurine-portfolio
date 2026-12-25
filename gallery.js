@@ -2,7 +2,8 @@
 const sets = {
   standing: ['hero front angle-a east se back sw west angle-b high high-left portrait face earrings hair backbow', '肖像 眼神 星坠 卷发 腰饰'],
   starleap: ['hero front angle-a angle-b se back sw west nw high high-left portrait face rightHand hair hands', '肖像 眼神 点颊 后发 手势'],
-  neo: ['hero front angle-b east se back sw west angle-a high high-left portrait sideface crown locks half', '静望 侧颜 耳饰 后发 半身']
+  neo: ['hero front angle-b east se back sw west angle-a high high-left portrait sideface crown locks half', '静望 侧颜 耳饰 后发 半身'],
+  vivlos: ['hero front angle-b east se back sw west angle-a high high-left portrait smile sideface braid anchor', '开口笑 浅笑 侧颜 发带 锚饰']
 };
 const viewer = document.querySelector('dialog');
 let active;
@@ -33,7 +34,7 @@ function gallery(section) {
   const labels = ('全身 正面 右前侧 右侧 右后侧 背面 左后侧 左侧 左前侧 右俯视 左俯视 '+details).split(' ');
   const base = 'images/'+section.dataset.slug+'/';
   const title = section.querySelector('h2').textContent;
-  const revision = section.id === 'neo' ? '' : '?v=hw01';
+  const revision = ['neo','vivlos'].includes(section.id) ? '' : '?v=hw01';
   const picture = section.querySelector('.open img');
   const caption = section.querySelector('.caption');
   const grid = section.querySelector('.thumbs');

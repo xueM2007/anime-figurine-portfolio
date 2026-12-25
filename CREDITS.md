@@ -16,4 +16,10 @@
 - Face adapted from the Neo Universe Ver. 1 MMD fan model by [Shado (@shadoners)](https://x.com/shadoners), released October 18, 2025. The hair, ears, ornaments, outfit, pose and base are from the A1 sculpt.
 - The model author specifies MMD-only, noncommercial use and prohibits redistribution of the model data. No separate permission for use outside MMD is claimed. Only still images are included. Character and model rights remain with their respective owners.
 
+## Vivlos
+- Original character by Cygames, [Umamusume Pretty Derby](https://umamusume.jp/character/vivlos/). See the [fan work guidelines](https://umamusume.jp/derivativework_guidelines/).
+- Sculpt reference from [Good Smile Company](https://www.goodsmile.com/ja/product/60292/ヴィブロス). No product photographs are included.
+- The face and expressions were adapted from ヨッシー’s ヨッシー式ヴィブロス MMD model. The hair, ears, outfit, pose and base come from the existing 1/7 sculpt. The barefoot variant uses CC0 anatomy references from Dan Ulrich and MakeHuman.
+- The original model has restrictions on software, modifications, distribution and commercial use. This gallery contains noncommercial still renders only. The model, textures and working files are not distributed here.
+
 No commercial sales, sponsorship, or claim of official endorsement. The portfolio is not a source-file release.
