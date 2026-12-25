@@ -10,12 +10,14 @@
 
 ## 01 · Gemini 猫（Gemini-chan）
 
-| 站立 W09 | 星跃 P19 / A14 |
+两种姿势均已更新至 HW01。全身图采用手办肤质，腰腹与四肢的光泽更协调。光脚版保留原来的脚尖角度，调整了后跟接地曲面与足底渐变。
+
+| 站立 · HW01 | 星跃 · HW01 |
 | :---: | :---: |
 | [![站立 · 原装鞋袜](images/gemini-standing/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/#standing) | [![星跃 · 原装鞋袜](images/gemini-starleap/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/#starleap) |
 | [站立 · 原装鞋袜](https://xuem2007.github.io/anime-figurine-portfolio/#standing) | [星跃 · 原装鞋袜](https://xuem2007.github.io/anime-figurine-portfolio/#starleap) |
 | [![站立 · 光脚](images/gemini-standing/bare/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#standing) | [![星跃 · 光脚](images/gemini-starleap/bare/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#starleap) |
-| [站立 · 光脚](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#standing) | [星跃 · 光脚（A14）](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#starleap) |
+| [站立 · 光脚](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#standing) | [星跃 · 光脚](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#starleap) |
 
 [站立 · 星坠](images/gemini-standing/earrings.jpg) · [站立 · 后发](images/gemini-standing/hair.jpg) · [星跃 · 侧后方](images/gemini-starleap/sw.jpg) · [星跃 · 点颊](images/gemini-starleap/rightHand.jpg)
 

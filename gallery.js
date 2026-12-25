@@ -33,6 +33,7 @@ function gallery(section) {
   const labels = ('全身 正面 右前侧 右侧 右后侧 背面 左后侧 左侧 左前侧 右俯视 左俯视 '+details).split(' ');
   const base = 'images/'+section.dataset.slug+'/';
   const title = section.querySelector('h2').textContent;
+  const revision = section.id === 'neo' ? '' : '?v=hw01';
   const picture = section.querySelector('.open img');
   const caption = section.querySelector('.caption');
   const grid = section.querySelector('.thumbs');
@@ -51,7 +52,7 @@ function gallery(section) {
   function select(i) {
     index = (i+keys.length)%keys.length;
     const detail = index>=11;
-    const path = base+(bare&&!detail?'bare/':'')+keys[index]+'.jpg';
+    const path = base+(bare&&!detail?'bare/':'')+keys[index]+'.jpg'+revision;
     const mode = detail?'近景':modes[Number(bare)].textContent;
     const label = mode+' · '+labels[index]+'　'+pad(index+1)+' / '+keys.length;
     if(picture.getAttribute('src')!==path) picture.src = path;
@@ -60,7 +61,7 @@ function gallery(section) {
     caption.textContent = label;
     modes.forEach((button,n)=>button.setAttribute('aria-pressed',n===Number(bare)));
     thumbs.forEach((button,n)=>button.setAttribute('aria-pressed',n===index));
-    grid.style.setProperty('--sheet','url("'+base+(bare?'bare':'standard')+'.webp")');
+    grid.style.setProperty('--sheet','url("'+base+(bare?'bare':'standard')+'.webp'+revision+'")');
     if(viewer.open) {
       const large = viewer.querySelector('img');
       large.src = path;
