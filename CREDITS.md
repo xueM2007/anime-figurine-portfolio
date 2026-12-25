@@ -1,0 +1,18 @@
+# Credits / 来源与权利
+
+本仓库是非商业、非官方数字手办展示。仅发布自制模型的渲染图，不包含可编辑模型、游戏或第三方原始网格、原始立绘及私人资料。
+
+## Gemini-chan
+- Character design: ZipZipPipe (胖次狐), https://space.bilibili.com/4168597
+- Illustration index: https://xn--pssy23gqgbz2d718b.com/zh-hant/works/gemini202610170002.html
+- Derived reference sheets: lmy414, https://github.com/lmy414/ai-chan-sheets — additions under CC BY-NC-SA 4.0; the underlying original design has its own rights. This portfolio's corresponding derived renders follow CC BY-NC-SA 4.0 where applicable: https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Modeling reference resources: VRoid Project / pixiv CC0 base models, Amarillo BlenderChan (CC0), Godot XR Tools hand model by Miodrag Sejic (CC0), Blender Studio Human Base Meshes foot by Dan Ulrich (CC0). The materials are not included in this repository.
+- The 3D work was reconstructed from reference, with changed proportions, geometry, poses, hair, garments, material, and base. No official affiliation.
+
+## Neo Universe
+- Original character: Cygames / Umamusume Pretty Derby, https://umamusume.jp/character/neouniverse/
+- Official derivative-work guidelines: https://umamusume.jp/derivativework_guidelines/
+- Pose/reference: Good Smile Company, https://www.goodsmile.com/en/product/1136846/POP+UP+PARADE+Neo+Universe+L+Size. No product photos are redistributed here.
+- Independent digital sculpt and renders; no original game model or original illustration in this repository. Character rights remain with their owners; no blanket open-source license is granted.
+
+No commercial sales, sponsorship, or claim of official endorsement. The portfolio is not a source-file release.
