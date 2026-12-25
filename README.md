@@ -50,3 +50,8 @@
 - 强击（Vivlos）归 Cygames，见[角色官网](https://umamusume.jp/character/vivlos/)。面部改编自ヨッシー制作的ヴィブロス同人模型。这里只展示渲染静帧。
 
 详细来源见 [CREDITS.md](CREDITS.md)。
+
+### 网页图片加载优化
+- 网页切换使用 previews/ 下的 WebP 预览，最长边 1400px，原 JPG 保留并可通过放大页的“查看原图”链接访问。
+- 更换或增加展示图片后，在仓库目录运行 `python build_previews.py`（依赖 Pillow），提交生成后的 previews/、preview-map.js 与 index.html。预览 URL 使用原图哈希自动更新缓存。
+- 仅预取接近可见展厅的相邻图片，节省流量模式或 2G 不主动预取。
