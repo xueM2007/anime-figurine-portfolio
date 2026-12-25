@@ -4,27 +4,32 @@
 
 两款非商业、非官方同人角色数字手办。展示图为 AI 辅助制作的 3D 渲染，素材来源见下方说明。
 
-[进入互动作品展厅 / Open gallery](https://xuem2007.github.io/anime-figurine-portfolio/)
+[打开在线展厅](https://xuem2007.github.io/anime-figurine-portfolio/) · [直接看光脚版](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#standing)
+
+三组造型共 81 张图。每组有 11 个全身角度，穿鞋与光脚可以同角度切换，另有 5 张共用近景。点击大图放大，左右滑动或按方向键翻页。
 
 ## 01 · Gemini 猫（Gemini-chan）
 
-| 站立 W09 | 星跃 P19 |
+| 站立 W09 | 星跃 P19 / A14 |
 | :---: | :---: |
-| <img src="images/gemini-standing/hero.jpg" width="300" alt="Gemini-chan standing figurine"> | <img src="images/gemini-starleap/hero.jpg" width="300" alt="Gemini-chan starleap figurine"> |
+| [![站立 · 原装鞋袜](images/gemini-standing/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/#standing) | [![星跃 · 原装鞋袜](images/gemini-starleap/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/#starleap) |
+| [站立 · 原装鞋袜](https://xuem2007.github.io/anime-figurine-portfolio/#standing) | [星跃 · 原装鞋袜](https://xuem2007.github.io/anime-figurine-portfolio/#starleap) |
+| [![站立 · 光脚](images/gemini-standing/bare/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#standing) | [![星跃 · 光脚](images/gemini-starleap/bare/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#starleap) |
+| [站立 · 光脚](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#standing) | [星跃 · 光脚（A14）](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#starleap) |
 
-紫蓝渐变发、异色瞳、四角星装饰和分层服装。展示两个姿态，从头脸、发束、服装比例与饰品到整体姿态逐步精修。
-
-[站立正面](images/gemini-standing/front.jpg) · [站立侧面](images/gemini-standing/angle-a.jpg) · [站立背面](images/gemini-standing/back.jpg) · [星跃正面](images/gemini-starleap/front.jpg) · [星跃背面](images/gemini-starleap/back.jpg) · [头像细节](images/gemini-starleap/portrait.jpg)
+[站立 · 星坠](images/gemini-standing/earrings.jpg) · [站立 · 后发](images/gemini-standing/hair.jpg) · [星跃 · 侧后方](images/gemini-starleap/sw.jpg) · [星跃 · 点颊](images/gemini-starleap/rightHand.jpg)
 
 ## 02 · 新宇宙（Neo Universe）
 
-<img src="images/neo-universe/portrait.jpg" width="380" alt="新宇宙 · 静望肖像"> <img src="images/neo-universe/hero.jpg" width="304" alt="新宇宙 · 决胜服全身">
+| 静望 | 决胜服 · 穿靴 | 决胜服 · 光脚 |
+| :---: | :---: | :---: |
+| [![静望肖像](images/neo-universe/portrait.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/#neo) | [![穿靴全身](images/neo-universe/hero.jpg)](images/neo-universe/hero.jpg) | [![光脚全身](images/neo-universe/bare/hero.jpg)](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#neo) |
 
-[静望 · 多视角展示](https://xuem2007.github.io/anime-figurine-portfolio/#neo)
+[静望 · 多视角展示](https://xuem2007.github.io/anime-figurine-portfolio/#neo) · [光脚版 · 多视角展示](https://xuem2007.github.io/anime-figurine-portfolio/?look=bare#neo)
 
 保留 A1 版的金蓝长发、马耳、星饰和 Universe-Naut 决胜服。面部采用 [Shado（@shadoners）](https://x.com/shadoners) 制作的新宇宙同人模型，经适配后用于这组静态渲染。
 
-[正面](images/neo-universe/front.jpg) · [角度 A](images/neo-universe/angle-a.jpg) · [背面](images/neo-universe/back.jpg) · [角度 B](images/neo-universe/angle-b.jpg) · [头像细节](images/neo-universe/portrait.jpg)
+[正面](images/neo-universe/front.jpg) · [左前侧](images/neo-universe/angle-a.jpg) · [背面](images/neo-universe/back.jpg) · [右前侧](images/neo-universe/angle-b.jpg) · [头像细节](images/neo-universe/portrait.jpg)
 
 ## 关于展示与权利
 
