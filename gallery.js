@@ -53,7 +53,8 @@ function gallery(section) {
   function select(i) {
     index = (i+keys.length)%keys.length;
     const detail = index>=11;
-    const path = base+(bare&&!detail?'bare/':'')+keys[index]+'.jpg'+revision;
+    const imageVersion = section.id === 'neo' && bare ? '?v=neo-a1-1225' : revision;
+    const path = base+(bare&&!detail?'bare/':'')+keys[index]+'.jpg'+imageVersion;
     const mode = detail?'近景':modes[Number(bare)].textContent;
     const label = mode+' · '+labels[index]+'　'+pad(index+1)+' / '+keys.length;
     if(picture.getAttribute('src')!==path) picture.src = path;
@@ -62,7 +63,7 @@ function gallery(section) {
     caption.textContent = label;
     modes.forEach((button,n)=>button.setAttribute('aria-pressed',n===Number(bare)));
     thumbs.forEach((button,n)=>button.setAttribute('aria-pressed',n===index));
-    grid.style.setProperty('--sheet','url("'+base+(bare?'bare':'standard')+'.webp'+revision+'")');
+    grid.style.setProperty('--sheet','url("'+base+(bare?'bare':'standard')+'.webp'+imageVersion+'")');
     if(viewer.open) {
       const large = viewer.querySelector('img');
       large.src = path;
